@@ -144,6 +144,7 @@ app.get('/ads.txt', (req, res) => {
 });
 app.get('/privacy', (req, res) => res.type('html').send(privacyPage(process.env.CONTACT_EMAIL)));
 app.get('/about', (req, res) => res.type('html').send(aboutPage(process.env.CONTACT_EMAIL)));
+app.get('/healthz', (req, res) => res.type('text/plain').send('ok'));
 app.get('/robots.txt', (req, res) => res.type('text/plain').send('User-agent: *\nAllow: /\nDisallow: /api/\n'));
 
 /* ---------- HTML: 공개 정보로만 메타 태그를 만듭니다 ---------- */

@@ -1,0 +1,20 @@
+services:
+  - type: web
+    runtime: node
+    name: poko-web
+    plan: 0.5c-512mb
+    region: singapore
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    disk:
+      name: poko-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DB_PATH
+        value: /data/poko.db
+      - key: CONTACT_EMAIL
+        value: gonglge03@gmail.com

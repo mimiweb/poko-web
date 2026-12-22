@@ -1,0 +1,26 @@
+
+.pk-sway{animation:pk-sway 3.2s step-end infinite}@keyframes pk-sway{0%{transform:translateX(0)}50%{transform:translateX(1px)}}
+.pk-drift{animation:pk-drift 90s steps(180) infinite}@keyframes pk-drift{from{left:-30%}to{left:104%}}
+.pk-walk{animation:pk-walk 16s steps(48) infinite alternate}@keyframes pk-walk{from{left:0;transform:translateX(0)}to{left:100%;transform:translateX(-100%)}}
+.pk-flip{animation:pk-flip 32s step-end infinite}@keyframes pk-flip{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+.pk-fa{animation:pk-fa .7s step-end infinite}@keyframes pk-fa{0%{opacity:1}50%{opacity:0}}
+.pk-fb{opacity:0;animation:pk-fb .7s step-end infinite}@keyframes pk-fb{0%{opacity:0}50%{opacity:1}}
+.pk-bob{animation:pk-bob 1.6s step-end infinite}@keyframes pk-bob{0%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.pk-flap{animation:pk-flap .36s step-end infinite}@keyframes pk-flap{0%{transform:scaleX(1)}50%{transform:scaleX(.45)}}
+.pk-fly1{animation:pk-fly1 10s steps(50) infinite}@keyframes pk-fly1{0%,100%{transform:translate(0,0)}25%{transform:translate(34px,-20px)}50%{transform:translate(64px,2px)}75%{transform:translate(26px,18px)}}
+.pk-fly2{animation:pk-fly2 12s steps(60) infinite}@keyframes pk-fly2{0%,100%{transform:translate(0,0)}25%{transform:translate(-30px,14px)}50%{transform:translate(-58px,-10px)}75%{transform:translate(-22px,-24px)}}
+.pk-cross{animation:pk-cross 28s steps(140) infinite}@keyframes pk-cross{from{left:-12%}to{left:106%}}
+.pk-shoot{opacity:0;animation:pk-shoot 7s linear infinite}@keyframes pk-shoot{0%{transform:translate(0,0);opacity:0}4%{opacity:1}14%{transform:translate(-120px,60px);opacity:0}100%{opacity:0}}
+.pk-rise{opacity:0;animation:pk-rise 3.6s steps(12) infinite}@keyframes pk-rise{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-70px);opacity:0}}
+.pk-tw{animation:pk-tw 2.4s steps(3) infinite}@keyframes pk-tw{0%,100%{opacity:1}50%{opacity:.3}}
+.pk-glow{animation:pk-glow 4s ease-in-out infinite}@keyframes pk-glow{0%,100%{opacity:.25;transform:translate(0,0)}50%{opacity:1;transform:translate(6px,-10px)}}
+.pk-aura{animation:pk-aura 2s step-end infinite}@keyframes pk-aura{0%{opacity:1}50%{opacity:.45}}
+.pk-drop{animation:pk-drop .9s ease-out}@keyframes pk-drop{0%{transform:translateY(-60px) scale(1.3);opacity:0}55%{transform:translateY(5px) scale(1);opacity:1}75%{transform:translateY(-3px)}100%{transform:translateY(0)}}
+.pk-tagin{animation:pk-tagin .9s steps(6)}@keyframes pk-tagin{0%{transform:translate(-50%,8px);opacity:0}100%{transform:translate(-50%,0);opacity:1}}
+.pk-jump{animation:pk-jump .5s steps(5)}@keyframes pk-jump{0%,100%{transform:translateY(0)}45%{transform:translateY(-18px)}}
+.pk-pop{animation:pk-pop .9s steps(6) forwards}@keyframes pk-pop{from{transform:translateY(0);opacity:1}to{transform:translateY(-26px);opacity:0}}
+.pk-burst{animation:pk-burst 1.3s steps(8) forwards}@keyframes pk-burst{from{transform:scale(.2);opacity:1}to{transform:scale(1.7);opacity:0}}
+.pk-flash{animation:pk-flash .7s forwards}@keyframes pk-flash{from{opacity:.75}to{opacity:0}}
+.pk-bubble{animation:pk-bubble 2.8s forwards}@keyframes pk-bubble{0%{transform:translateY(6px);opacity:0}12%{transform:translateY(0);opacity:1}85%{opacity:1}100%{opacity:0}}
+.pk-still [class*="pk-"]{animation:none!important}
+@media (prefers-reduced-motion: reduce){[class*="pk-"]{animation:none!important}}
